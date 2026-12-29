@@ -1,0 +1,11 @@
+# Recommended DNS blocks for both resolvers (registered domains, lower case, no wildcards).
+# Do not block ghatpath.example, gcl.internal, avshield.example or any known_services.csv domain.
+# DGA NXDOMAIN names that never resolved are not listed individually; their three C2 domains are.
+cdn-mirror-sync.example
+bzd4oepvbncride.example
+vxecauqwrzert.example
+ijskfrgluefp.example
+cloudsync-backup.example
+ghatpaht-refunds.example
+invoice-viewer-pro.example
+quickfile-share.example
